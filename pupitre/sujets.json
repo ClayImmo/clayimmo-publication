@@ -91,5 +91,15 @@
   "par": null,
   "le": null,
   "rev": 2
+ },
+ {
+  "id": "v1",
+  "sujet": "Vœux 2027 : ouverture de la gestion locative",
+  "semaine": "2027-01-04",
+  "statut": "a_valider",
+  "note": "Vidéo, légende et date approuvées par Maneli. Acte Home Gest signé le 30 décembre 2026. À valider ici avant le 4 janvier.",
+  "par": null,
+  "le": null,
+  "rev": 1
  }
 ]

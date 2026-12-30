@@ -734,7 +734,7 @@
  },
  {
   "canal": "instagram",
-  "date": "2027-01-05T18:10:00+01:00",
+  "date": "2027-01-06T18:10:00+01:00",
   "fichier": "ci-r10_conge.mp4",
   "format": "Reel",
   "key": "t2-ig-reel",
@@ -751,7 +751,7 @@
   "sujet_id": "t2",
   "texte": "Vous vendez un appartement loué vide ? Votre locataire a priorité pour l'acheter.\n\nCongé au moins 6 mois avant la fin du bail, avec le prix et les conditions. 2 mois pour accepter, puis 2 mois pour signer, 4 s'il emprunte. En meublé, pas de droit de préemption.\n\nSource : loi du 6 juillet 1989, article 15.\n\n#ClayImmo #ImmobilierParis #ImmobilierAutrement #AgenceIndépendante #Paris6",
   "titre": "",
-  "rev": 2
+  "rev": 3
  },
  {
   "canal": "instagram",
@@ -860,6 +860,48 @@
   "sujet_id": "w3",
   "texte": "Le mobilier vendu avec l'appartement, listé et chiffré dans l'acte, n'entre pas dans la base des droits de mutation.\n\nExemple : 250 000 € dont 10 000 € de meubles, droits calculés sur 240 000 €. Une cuisine fixée, des placards encastrés ou des radiateurs restent dans le prix du bien. Valeur réelle d'occasion uniquement : une surévaluation expose à un redressement.\n\nSource : PAP, mars 2025.\n\nClayImmo, agence immobilière indépendante, 6 rue Stanislas, Paris 6e.\nEstimation gratuite et sans engagement : https://clayimmo.com\n01 45 51 62 13",
   "titre": "Acheter meublé : les meubles réduisent-ils les frais de notaire ?",
+  "rev": 1
+ },
+ {
+  "canal": "instagram",
+  "date": "2027-01-05T18:10:00+01:00",
+  "fichier": "ci-voeux-2027.mp4",
+  "format": "Reel",
+  "key": "voeux-2027-ig",
+  "le": null,
+  "media": [
+   "media/ci-voeux-2027.mp4"
+  ],
+  "note": "",
+  "par": null,
+  "publication": "",
+  "semaine": "2027-01-04",
+  "statut": "a_valider",
+  "sujet": "Vœux 2027 : ouverture de la gestion locative",
+  "sujet_id": "v1",
+  "texte": "Belle année 2027 !\n\nDepuis 2012, nous accompagnons vos projets immobiliers en toute discrétion. En 2027, ClayImmo s'ouvre à la gestion locative, pour prendre soin de vos biens dans la durée.",
+  "titre": "",
+  "rev": 1
+ },
+ {
+  "canal": "linkedin",
+  "date": "2027-01-05T18:10:00+01:00",
+  "fichier": "ci-voeux-2027.mp4",
+  "format": "Vidéo 9:16",
+  "key": "voeux-2027-li",
+  "le": null,
+  "media": [
+   "media/ci-voeux-2027.mp4"
+  ],
+  "note": "",
+  "par": null,
+  "publication": "",
+  "semaine": "2027-01-04",
+  "statut": "a_valider",
+  "sujet": "Vœux 2027 : ouverture de la gestion locative",
+  "sujet_id": "v1",
+  "texte": "Belle année 2027 !\n\nDepuis 2012, nous accompagnons vos projets immobiliers en toute discrétion. En 2027, ClayImmo s'ouvre à la gestion locative, pour prendre soin de vos biens dans la durée.",
+  "titre": "",
   "rev": 1
  }
 ]
