@@ -101,5 +101,15 @@
   "par": null,
   "le": null,
   "rev": 1
+ },
+ {
+  "id": "m1",
+  "sujet": "Voir au-delà du bien : la lumière, le calme, le potentiel",
+  "semaine": "2027-01-11",
+  "statut": "a_valider",
+  "note": "Vidéo approuvée par Maneli. Légendes et dates proposées, à valider d'ici le 11 janvier.",
+  "par": null,
+  "le": null,
+  "rev": 1
  }
 ]

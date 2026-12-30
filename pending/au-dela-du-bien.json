@@ -1,0 +1,21 @@
+{
+ "thumbnailOffsetMs": 300,
+ "items": [
+  {
+   "key": "audela-ig",
+   "channel": "instagram",
+   "dueAt": "2027-01-12T18:10:00+01:00",
+   "video": "ci-au-dela-du-bien.mp4",
+   "text": "Un appartement, c'est une adresse et des mètres carrés. C'est aussi la lumière de fin de journée dans le salon, le calme côté cour, une pièce qui attend un autre usage.\n\nCes qualités ne figurent dans aucune fiche technique. Notre métier est de les voir, puis de les faire voir.\n\nClayImmo, l'immobilier autrement.\n\nImages d'illustration générées par IA.\n\n#ClayImmo #ImmobilierParis #ImmobilierAutrement #AgenceIndépendante #Paris6",
+   "thumbnailOffsetMs": 7000
+  },
+  {
+   "key": "audela-li",
+   "channel": "linkedin",
+   "dueAt": "2027-01-14T08:15:00+01:00",
+   "video": "ci-au-dela-du-bien.mp4",
+   "text": "Un appartement, c'est une adresse et des mètres carrés. C'est aussi la lumière de fin de journée dans le salon, le calme côté cour, une pièce qui attend un autre usage.\n\nCes qualités ne figurent dans aucune fiche technique. Notre métier est de les voir, puis de les faire voir.\n\nClayImmo, l'immobilier autrement.\n\nImages d'illustration générées par IA.",
+   "thumbnailOffsetMs": 7000
+  }
+ ]
+}
